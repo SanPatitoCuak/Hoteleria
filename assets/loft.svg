@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="Dormitorio loft con cama queen, luz natural y detalles cálidos">
+  <defs>
+    <linearGradient id="w" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f0e5d5"/><stop offset="1" stop-color="#dccab1"/></linearGradient>
+    <linearGradient id="win" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c9dfe4"/><stop offset="0.7" stop-color="#f7dfb8"/><stop offset="1" stop-color="#f5c996"/></linearGradient>
+    <linearGradient id="wood" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a9784e"/><stop offset="1" stop-color="#7b5233"/></linearGradient>
+    <linearGradient id="linen" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fdf9f1"/><stop offset="1" stop-color="#e7dac7"/></linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#ffe5b0" stop-opacity="0.55"/><stop offset="1" stop-color="#ffe5b0" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#w)"/>
+  <rect y="400" width="800" height="200" fill="url(#wood)"/>
+  <g stroke="#5d3e26" stroke-width="1.5" opacity="0.3"><path d="M0 445h800M0 495h800M0 550h800"/></g>
+  <path d="M0 400h800" stroke="#5d3e26" stroke-width="3" opacity="0.5"/>
+
+  <!-- Ventana y cortinas -->
+  <rect x="520" y="70" width="210" height="290" rx="4" fill="#c9ad8c"/>
+  <rect x="530" y="80" width="190" height="270" fill="url(#win)"/>
+  <path d="M530 300q45-14 95 0t95 0v50H530Z" fill="#9fb59b" opacity="0.65"/>
+  <path d="M625 80v270" stroke="#c9ad8c" stroke-width="8"/>
+  <path d="M530 215h190" stroke="#c9ad8c" stroke-width="7"/>
+  <path d="M500 60q26 140 10 320h34q-8-170-8-320Z" fill="#f6efe2" opacity="0.9"/>
+  <path d="M742 60q-24 140-10 320h-30q8-170 8-320Z" fill="#f6efe2" opacity="0.9"/>
+
+  <!-- Cabecero de madera -->
+  <rect x="115" y="230" width="355" height="210" rx="12" fill="#b5875c"/>
+  <g stroke="#8e6742" stroke-width="2" opacity="0.5"><path d="M185 230v210M255 230v210M325 230v210M395 230v210"/></g>
+
+  <!-- Lámparas de mesa -->
+  <ellipse cx="75" cy="270" rx="70" ry="70" fill="url(#glow)"/>
+  <rect x="62" y="330" width="26" height="70" rx="4" fill="#8b6748"/>
+  <path d="M44 330q30-44 62 0Z" fill="#f0dab2" stroke="#c8a677" stroke-width="2"/>
+  <ellipse cx="510" cy="270" rx="70" ry="70" fill="url(#glow)"/>
+  <rect x="497" y="330" width="26" height="70" rx="4" fill="#8b6748"/>
+  <path d="M479 330q30-44 62 0Z" fill="#f0dab2" stroke="#c8a677" stroke-width="2"/>
+
+  <!-- Cama -->
+  <ellipse cx="292" cy="515" rx="235" ry="36" fill="#5a3b23" opacity="0.28"/>
+  <rect x="90" y="375" width="405" height="135" rx="14" fill="#e9decc" stroke="#cdb99e" stroke-width="2"/>
+  <path d="M90 420h405v90H90Z" fill="url(#linen)"/>
+  <rect x="120" y="322" width="118" height="62" rx="16" fill="#fbf6ec" stroke="#dfd0ba" stroke-width="2"/>
+  <rect x="248" y="322" width="118" height="62" rx="16" fill="#fbf6ec" stroke="#dfd0ba" stroke-width="2"/>
+  <rect x="105" y="415" width="375" height="58" rx="10" fill="#c07d58" opacity="0.9"/>
+  <path d="M105 445q95-16 188 0t187 0" stroke="#e2a880" stroke-width="3" fill="none" opacity="0.7"/>
+  <rect x="220" y="390" width="145" height="42" rx="12" fill="#7d9480" transform="rotate(-3 292 411)"/>
+
+  <!-- Mesitas de noche -->
+  <rect x="30" y="398" width="60" height="72" rx="5" fill="#a97c52"/>
+  <rect x="495" y="398" width="60" height="72" rx="5" fill="#a97c52"/>
+  <circle cx="60" cy="434" r="3" fill="#e6d4b8"/><circle cx="525" cy="434" r="3" fill="#e6d4b8"/>
+
+  <!-- Cuadro y planta -->
+  <rect x="180" y="92" width="140" height="100" rx="3" fill="#b98b60"/>
+  <rect x="190" y="102" width="120" height="80" fill="#f5ebdc"/>
+  <circle cx="250" cy="140" r="24" fill="#d59b76" opacity="0.85"/>
+  <path d="M190 182q32-40 60-12t60-28v40H190Z" fill="#8d9f80"/>
+  <path d="M735 460l-10 55h48l-10-55Z" fill="#b87a55"/>
+  <g stroke="#4f6b48" stroke-width="4" fill="none"><path d="M749 460q-6-70-18-110"/><path d="M749 460q16-60 28-95"/></g>
+  <g fill="#638054"><ellipse cx="720" cy="362" rx="22" ry="11" transform="rotate(-28 720 362)"/><ellipse cx="772" cy="372" rx="22" ry="11" transform="rotate(24 772 372)"/><ellipse cx="742" cy="405" rx="20" ry="10" transform="rotate(14 742 405)"/></g>
+
+  <rect width="800" height="600" fill="#ffe0aa" opacity="0.05"/>
+</svg>

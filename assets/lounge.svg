@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="Sala común y barra de café de Aurora Stays con madera y cerámica artesanal">
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f1e7d8"/><stop offset="1" stop-color="#decbb2"/></linearGradient>
+    <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b2855c"/><stop offset="1" stop-color="#8a5f3c"/></linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c69a6b"/><stop offset="1" stop-color="#9c7149"/></linearGradient>
+    <radialGradient id="lamp" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#ffe2a6" stop-opacity="0.6"/><stop offset="1" stop-color="#ffe2a6" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#wall)"/>
+  <rect y="410" width="800" height="190" fill="url(#floor)"/>
+  <g stroke="#6a472b" stroke-width="2" opacity="0.3"><path d="M0 455h800M0 505h800M0 560h800"/></g>
+
+  <!-- Ventanales -->
+  <rect x="480" y="70" width="270" height="270" rx="6" fill="#c5a47e"/>
+  <rect x="492" y="82" width="246" height="246" fill="#d8e6e4"/>
+  <path d="M492 275q60-30 123-6t123-10v69H492Z" fill="#9db39a" opacity="0.7"/>
+  <path d="M615 82v246" stroke="#c5a47e" stroke-width="8"/>
+
+  <!-- Barra de café -->
+  <rect x="40" y="290" width="330" height="120" rx="6" fill="url(#bar)"/>
+  <rect x="30" y="280" width="350" height="18" rx="4" fill="#e4d2b9"/>
+  <g stroke="#8b623d" stroke-width="2" opacity="0.4"><path d="M125 308v102M215 308v102M300 308v102"/></g>
+  <!-- Máquina de café y tazas -->
+  <rect x="70" y="210" width="88" height="70" rx="8" fill="#5b524b"/>
+  <rect x="82" y="224" width="64" height="22" rx="4" fill="#8a7f75"/>
+  <rect x="98" y="254" width="32" height="20" rx="3" fill="#d8c6ad"/>
+  <rect x="190" y="248" width="34" height="32" rx="4" fill="#e9d9c1"/>
+  <rect x="234" y="252" width="34" height="28" rx="4" fill="#d8b18f"/>
+  <rect x="280" y="244" width="44" height="36" rx="6" fill="#c9a987"/>
+  <path d="M286 244q16-22 32 0" fill="#c9a987"/>
+  <!-- Estantería superior -->
+  <rect x="40" y="120" width="330" height="12" rx="3" fill="#b5875c"/>
+  <g>
+    <rect x="62" y="78" width="18" height="42" rx="3" fill="#8b5a42"/><rect x="86" y="86" width="16" height="34" rx="3" fill="#5b756d"/>
+    <rect x="108" y="72" width="20" height="48" rx="3" fill="#c99c63"/><rect x="136" y="88" width="16" height="32" rx="3" fill="#a85f48"/>
+    <ellipse cx="210" cy="106" rx="22" ry="14" fill="#d8b896"/><path d="M200 94h20l-3-12h-14Z" fill="#d8b896"/>
+    <circle cx="280" cy="100" r="18" fill="#e8d9c0" stroke="#b89872" stroke-width="3"/>
+    <path d="M320 120q-10-28 8-42" stroke="#5f754e" stroke-width="4" fill="none"/>
+    <ellipse cx="330" cy="80" rx="14" ry="8" transform="rotate(-25 330 80)" fill="#6f8a59"/>
+  </g>
+
+  <!-- Lámparas colgantes -->
+  <g stroke="#5f4b39" stroke-width="3">
+    <path d="M470 0v145"/><path d="M580 0v185"/><path d="M690 0v145"/>
+  </g>
+  <ellipse cx="470" cy="170" rx="110" ry="90" fill="url(#lamp)"/>
+  <ellipse cx="580" cy="210" rx="110" ry="90" fill="url(#lamp)"/>
+  <ellipse cx="690" cy="170" rx="110" ry="90" fill="url(#lamp)"/>
+  <g fill="#f0dcb6" stroke="#c8a677" stroke-width="2">
+    <path d="M442 170q28-38 56 0Z"/><path d="M552 210q28-38 56 0Z"/><path d="M662 170q28-38 56 0Z"/>
+  </g>
+
+  <!-- Mesa comunitaria -->
+  <ellipse cx="520" cy="530" rx="245" ry="45" fill="#5a3b23" opacity="0.25"/>
+  <rect x="280" y="430" width="480" height="24" rx="5" fill="#c19364" stroke="#8b623d" stroke-width="2"/>
+  <rect x="315" y="454" width="18" height="78" rx="3" fill="#8b623d"/><rect x="710" y="454" width="18" height="78" rx="3" fill="#8b623d"/>
+  <!-- Platos y florero -->
+  <ellipse cx="380" cy="430" rx="30" ry="9" fill="#f3e9d8"/><ellipse cx="380" cy="428" rx="20" ry="6" fill="#e2d0b6"/>
+  <ellipse cx="650" cy="430" rx="30" ry="9" fill="#f3e9d8"/><ellipse cx="650" cy="428" rx="20" ry="6" fill="#e2d0b6"/>
+  <path d="M515 430l-6-42h32l-6 42Z" fill="#b57352"/>
+  <g stroke="#5f754e" stroke-width="3" fill="none"><path d="M525 388q-8-28-16-42"/><path d="M525 388q10-32 20-44"/></g>
+  <g fill="#7d9670"><circle cx="506" cy="344" r="9"/><circle cx="546" cy="342" r="9"/><circle cx="526" cy="332" r="10"/></g>
+
+  <!-- Sillas -->
+  <g fill="#a97c52" stroke="#8b623d" stroke-width="2">
+    <rect x="330" y="470" width="14" height="90" rx="3"/><rect x="330" y="468" width="70" height="12" rx="4"/>
+    <rect x="690" y="470" width="14" height="90" rx="3"/><rect x="635" y="468" width="70" height="12" rx="4"/>
+  </g>
+
+  <!-- Planta -->
+  <path d="M760 500l-12 60h46l-12-60Z" fill="#b87a55"/>
+  <g stroke="#4f6b48" stroke-width="4" fill="none"><path d="M771 500q-6-75-20-120"/><path d="M771 500q16-65 30-100"/></g>
+  <g fill="#638054">
+    <ellipse cx="740" cy="390" rx="22" ry="11" transform="rotate(-28 740 390)"/>
+    <ellipse cx="795" cy="405" rx="22" ry="11" transform="rotate(24 795 405)"/>
+    <ellipse cx="765" cy="440" rx="20" ry="10" transform="rotate(14 765 440)"/>
+  </g>
+
+  <rect width="800" height="600" fill="#ffe0aa" opacity="0.05"/>
+</svg>

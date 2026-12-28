@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="Terraza penthouse con jacuzzi, tumbonas y atardecer sobre la ciudad">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7c8fb6"/><stop offset="0.45" stop-color="#d99a89"/><stop offset="0.78" stop-color="#f6bd86"/><stop offset="1" stop-color="#ffe0ae"/></linearGradient>
+    <linearGradient id="deck" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b6875c"/><stop offset="1" stop-color="#8a5f3c"/></linearGradient>
+    <linearGradient id="water" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8fb8c1"/><stop offset="1" stop-color="#5d929e"/></linearGradient>
+    <radialGradient id="sun" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#fff6d6" stop-opacity="0.95"/><stop offset="0.35" stop-color="#ffd89b" stop-opacity="0.45"/><stop offset="1" stop-color="#ffd89b" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#sky)"/>
+  <circle cx="560" cy="285" r="150" fill="url(#sun)"/>
+  <circle cx="560" cy="285" r="42" fill="#fff4d2"/>
+
+  <!-- Ciudad lejana -->
+  <g fill="#a77b76" opacity="0.55">
+    <rect x="0" y="290" width="46" height="90"/><rect x="56" y="265" width="38" height="115"/>
+    <rect x="105" y="300" width="52" height="80"/><rect x="170" y="245" width="44" height="135"/>
+    <rect x="225" y="280" width="60" height="100"/><rect x="300" y="255" width="40" height="125"/>
+    <rect x="352" y="295" width="55" height="85"/><rect x="420" y="270" width="48" height="110"/>
+    <rect x="480" y="305" width="42" height="75"/><rect x="620" y="265" width="50" height="115"/>
+    <rect x="682" y="290" width="44" height="90"/><rect x="738" y="250" width="62" height="130"/>
+  </g>
+  <g fill="#f7d9a6" opacity="0.4">
+    <rect x="66" y="280" width="6" height="8"/><rect x="80" y="300" width="6" height="8"/><rect x="182" y="265" width="6" height="8"/>
+    <rect x="196" y="290" width="6" height="8"/><rect x="312" y="275" width="6" height="8"/><rect x="432" y="290" width="6" height="8"/>
+    <rect x="632" y="285" width="6" height="8"/><rect x="750" y="270" width="6" height="8"/>
+  </g>
+  <rect y="375" width="800" height="45" fill="#7d8e97" opacity="0.6"/>
+
+  <!-- Baranda de cristal -->
+  <rect y="358" width="800" height="52" fill="#e9f1f2" opacity="0.25"/>
+  <path d="M0 358h800" stroke="#f4e6d4" stroke-width="5"/>
+  <path d="M0 410h800" stroke="#6b5341" stroke-width="8"/>
+  <g stroke="#6b5341" stroke-width="5" opacity="0.8"><path d="M120 358v52M320 358v52M520 358v52M700 358v52"/></g>
+
+  <!-- Deck de madera -->
+  <path d="M0 410h800v190H0Z" fill="url(#deck)"/>
+  <g stroke="#6a472b" stroke-width="2" opacity="0.4"><path d="M0 448h800M0 490h800M0 535h800M0 580h800"/></g>
+
+  <!-- Jacuzzi -->
+  <ellipse cx="410" cy="505" rx="215" ry="78" fill="#5e3f27" opacity="0.35"/>
+  <rect x="195" y="430" width="430" height="130" rx="26" fill="#e5d3b8" stroke="#c5a985" stroke-width="4"/>
+  <rect x="212" y="444" width="396" height="102" rx="20" fill="url(#water)"/>
+  <g stroke="#d9f1f3" stroke-width="3" fill="none" opacity="0.7">
+    <path d="M245 480q35-12 70 0t70 0t70 0t70 0"/><path d="M260 510q40-10 80 0t80 0t80 0"/>
+    <path d="M280 530q35-8 70 0t70 0t70 0"/>
+  </g>
+  <g fill="#ffffff" opacity="0.45"><circle cx="290" cy="468" r="6"/><circle cx="330" cy="522" r="4"/><circle cx="470" cy="470" r="5"/><circle cx="540" cy="515" r="6"/><circle cx="395" cy="495" r="4"/></g>
+
+  <!-- Tumbona izquierda -->
+  <g>
+    <path d="M35 500l95-15 25 75-100 15Z" fill="#f3e7d4" stroke="#d3bda2" stroke-width="3"/>
+    <path d="M35 500l-18-70 42-8 22 68Z" fill="#f3e7d4" stroke="#d3bda2" stroke-width="3"/>
+    <path d="M45 490l80-12M48 462l60-10" stroke="#d8c3a8" stroke-width="3"/>
+    <rect x="60" y="560" width="10" height="24" fill="#7d5636"/><rect x="130" y="555" width="10" height="24" fill="#7d5636"/>
+  </g>
+
+  <!-- Palma derecha -->
+  <g>
+    <path d="M735 515q-14-130 12-230" stroke="#6a5942" stroke-width="10" fill="none"/>
+    <g fill="#5c7a52">
+      <path d="M747 285q-70-40-115-10 55-3 115 10Z"/><path d="M747 285q-26-70 20-95-8 52-20 95Z"/>
+      <path d="M747 285q55-48 70-8-40-8-70 8Z"/><path d="M747 285q65 10 90 58-50-30-90-58Z"/>
+      <path d="M747 285q-50 28-72 76 42-34 72-76Z"/>
+    </g>
+    <g fill="#7c9664" opacity="0.85">
+      <path d="M747 285q-40-55-70-50 35 18 70 50Z"/><path d="M747 285q30-58 68-48-35 20-68 48Z"/>
+    </g>
+    <path d="M700 540l-14 46h88l-14-46Z" fill="#b87a55"/>
+  </g>
+
+  <!-- Macetas pequeñas -->
+  <path d="M108 430l-8 32h42l-8-32Z" fill="#b87a55"/>
+  <g fill="#5c7a52"><ellipse cx="121" cy="420" rx="16" ry="9" transform="rotate(-30 121 420)"/><ellipse cx="139" cy="416" rx="16" ry="9" transform="rotate(25 139 416)"/></g>
+  <path d="M665 430l-8 32h42l-8-32Z" fill="#b87a55"/>
+  <g fill="#5c7a52"><ellipse cx="678" cy="420" rx="16" ry="9" transform="rotate(-30 678 420)"/><ellipse cx="696" cy="416" rx="16" ry="9" transform="rotate(25 696 416)"/></g>
+
+  <rect width="800" height="600" fill="#ffe1ad" opacity="0.06"/>
+</svg>

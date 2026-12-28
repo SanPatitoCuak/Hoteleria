@@ -1,0 +1,159 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img" aria-label="Sala luminosa de Aurora Stays con ventana en arco hacia la terraza al atardecer">
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#efe4d4"/><stop offset="0.55" stop-color="#e6d5bf"/><stop offset="1" stop-color="#d9c3a8"/>
+    </linearGradient>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f6bd86"/><stop offset="0.45" stop-color="#f4a67e"/><stop offset="0.8" stop-color="#f8cf9c"/><stop offset="1" stop-color="#ffe3b8"/>
+    </linearGradient>
+    <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7d9d9f"/><stop offset="1" stop-color="#5f8388"/>
+    </linearGradient>
+    <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#a8784e"/><stop offset="1" stop-color="#7c5334"/>
+    </linearGradient>
+    <linearGradient id="sofa" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fbf6ed"/><stop offset="1" stop-color="#e8dccb"/>
+    </linearGradient>
+    <linearGradient id="sunbeam" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff4d2" stop-opacity="0.55"/><stop offset="1" stop-color="#fff4d2" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="lamp" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ffdf9e" stop-opacity="0.65"/><stop offset="1" stop-color="#ffdf9e" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="shade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3e2c4"/><stop offset="1" stop-color="#d5b48a"/>
+    </linearGradient>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="14"/></filter>
+    <clipPath id="arch"><path d="M980 640V330a210 210 0 0 1 420 0v310Z"/></clipPath>
+  </defs>
+
+  <!-- Pared y techo -->
+  <rect width="1600" height="900" fill="url(#wall)"/>
+  <rect width="1600" height="86" fill="#f3ebdf" opacity="0.6"/>
+  <path d="M0 86h1600" stroke="#c8b298" stroke-width="2" opacity="0.55"/>
+  <g stroke="#cbb69c" stroke-width="1" opacity="0.35">
+    <path d="M160 86v570M320 86v570M480 86v570M640 86v570M800 86v570M1440 86v570"/>
+  </g>
+
+  <!-- Ventana en arco con vista -->
+  <path d="M964 648V330a226 226 0 0 1 452 0v318Z" fill="#c09d76" opacity="0.45"/>
+  <g clip-path="url(#arch)">
+    <rect x="980" y="110" width="420" height="530" fill="url(#sky)"/>
+    <circle cx="1245" cy="400" r="66" fill="#fff1c9" opacity="0.9" filter="url(#soft)"/>
+    <circle cx="1245" cy="400" r="34" fill="#fff7df"/>
+    <path d="M980 475h420v165H980Z" fill="url(#sea)"/>
+    <g fill="#d59b76" opacity="0.72">
+      <path d="M980 475l45-52 30 22 38-46 34 34 40-58 36 44 42-38 35 32 40-26 40 40v48H980Z"/>
+    </g>
+    <g fill="#b67e62" opacity="0.55">
+      <rect x="1000" y="425" width="18" height="50"/><rect x="1030" y="440" width="22" height="35"/>
+      <rect x="1090" y="412" width="16" height="63"/><rect x="1120" y="435" width="26" height="40"/>
+      <rect x="1310" y="420" width="20" height="55"/><rect x="1345" y="438" width="24" height="37"/>
+    </g>
+    <path d="M980 505q60-8 120 0t120 0t120 0t60 0" stroke="#ffe8c2" stroke-width="2" fill="none" opacity="0.6"/>
+    <!-- Baranda de terraza -->
+    <rect x="980" y="575" width="420" height="10" fill="#5e4633" opacity="0.8"/>
+    <g stroke="#5e4633" stroke-width="4" opacity="0.65">
+      <path d="M1020 585v55M1070 585v55M1120 585v55M1170 585v55M1220 585v55M1270 585v55M1320 585v55M1370 585v55"/>
+    </g>
+    <!-- Palma -->
+    <path d="M1030 580q-8-90 6-160" stroke="#5f6f4e" stroke-width="7" fill="none"/>
+    <g fill="#5f754e" opacity="0.9">
+      <path d="M1036 420q-45-30-72-8 36-4 72 8Z"/><path d="M1036 420q-10-50 20-66-6 36-20 66Z"/>
+      <path d="M1036 420q40-32 74-16-38 2-74 16Z"/><path d="M1036 420q42 8 62 42-36-18-62-42Z"/>
+    </g>
+  </g>
+  <path d="M980 640V330a210 210 0 0 1 420 0v310Z" fill="none" stroke="#f7eee2" stroke-width="14"/>
+  <path d="M1190 122v518" stroke="#f7eee2" stroke-width="9"/>
+  <path d="M980 415h420" stroke="#f7eee2" stroke-width="8"/>
+
+  <!-- Haz de sol -->
+  <path d="M1000 400 620 900h620l330-400Z" fill="url(#sunbeam)"/>
+
+  <!-- Piso de madera -->
+  <path d="M0 640h1600v260H0Z" fill="url(#floor)"/>
+  <g stroke="#5e3e26" stroke-width="2" opacity="0.35">
+    <path d="M0 690h1600M0 745h1600M0 805h1600M0 870h1600"/>
+    <path d="M240 640l-40 260M560 640l-30 260M900 640v260M1240 640l40 260"/>
+  </g>
+  <path d="M0 640h1600" stroke="#5d3f28" stroke-width="4" opacity="0.6"/>
+
+  <!-- Alfombra tejida -->
+  <ellipse cx="700" cy="790" rx="430" ry="88" fill="#e7d6bd" opacity="0.85"/>
+  <ellipse cx="700" cy="790" rx="395" ry="72" fill="none" stroke="#cbb392" stroke-width="4" opacity="0.7"/>
+  <ellipse cx="700" cy="790" rx="360" ry="58" fill="none" stroke="#cbb392" stroke-width="2" opacity="0.5"/>
+
+  <!-- Estantería izquierda -->
+  <rect x="90" y="170" width="250" height="470" rx="6" fill="#c7a47c"/>
+  <rect x="104" y="184" width="222" height="442" fill="#e9dac6"/>
+  <g fill="#b98c60">
+    <rect x="104" y="300" width="222" height="10"/><rect x="104" y="430" width="222" height="10"/><rect x="104" y="560" width="222" height="10"/>
+  </g>
+  <g>
+    <rect x="124" y="228" width="16" height="72" rx="2" fill="#8b5a42"/><rect x="144" y="240" width="14" height="60" rx="2" fill="#c17a55"/>
+    <rect x="162" y="222" width="18" height="78" rx="2" fill="#5b756d"/><rect x="186" y="248" width="14" height="52" rx="2" fill="#d6b17a"/>
+    <ellipse cx="270" cy="284" rx="24" ry="18" fill="#b57352"/><path d="M258 268h24l-4-16h-16Z" fill="#b57352"/>
+    <rect x="126" y="350" width="22" height="80" rx="2" fill="#5b756d"/><rect x="152" y="366" width="16" height="64" rx="2" fill="#a85f48"/>
+    <rect x="172" y="344" width="18" height="86" rx="2" fill="#c99c63"/>
+    <circle cx="270" cy="405" r="24" fill="#e8d9c0" stroke="#b89872" stroke-width="3"/>
+    <rect x="130" y="480" width="70" height="80" rx="4" fill="#d8c2a2" stroke="#8b6c4e" stroke-width="3"/>
+    <path d="M140 545l18-28 14 18 12-14 12 24Z" fill="#8f9d7a"/>
+    <path d="M230 560q-16-46 8-78" stroke="#5f754e" stroke-width="5" fill="none"/>
+    <ellipse cx="240" cy="478" rx="18" ry="10" transform="rotate(-25 240 478)" fill="#6f8a59"/>
+    <ellipse cx="224" cy="495" rx="16" ry="9" transform="rotate(25 224 495)" fill="#6f8a59"/>
+  </g>
+
+  <!-- Lámpara colgante -->
+  <path d="M700 86v170" stroke="#5f4b39" stroke-width="4"/>
+  <ellipse cx="700" cy="260" rx="400" ry="260" fill="url(#lamp)"/>
+  <path d="M636 290q64-70 128 0Z" fill="url(#shade)" stroke="#b89266" stroke-width="2"/>
+  <ellipse cx="700" cy="290" rx="64" ry="10" fill="#fff0ce" opacity="0.9"/>
+
+  <!-- Sofá de lino -->
+  <g>
+    <rect x="360" y="545" width="540" height="120" rx="28" fill="#ddcdb7" opacity="0.7"/>
+    <rect x="380" y="520" width="500" height="130" rx="26" fill="url(#sofa)" stroke="#d4c3ab" stroke-width="2"/>
+    <rect x="395" y="565" width="470" height="72" rx="18" fill="#f7f0e4" stroke="#ddcdb6" stroke-width="2"/>
+    <path d="M630 565v72" stroke="#ddcdb6" stroke-width="2"/>
+    <rect x="370" y="575" width="62" height="86" rx="18" fill="#efe4d3"/>
+    <rect x="828" y="575" width="62" height="86" rx="18" fill="#efe4d3"/>
+    <rect x="420" y="548" width="84" height="64" rx="14" fill="#c47e58" transform="rotate(-7 462 580)"/>
+    <rect x="752" y="546" width="82" height="66" rx="14" fill="#7d9480" transform="rotate(8 793 579)"/>
+    <rect x="532" y="552" width="66" height="58" rx="14" fill="#e2c79a"/>
+    <rect x="400" y="648" width="26" height="40" rx="6" fill="#7a5638"/><rect x="834" y="648" width="26" height="40" rx="6" fill="#7a5638"/>
+  </g>
+
+  <!-- Mesa de centro -->
+  <ellipse cx="660" cy="730" rx="160" ry="42" fill="#6e4a2e" opacity="0.28"/>
+  <ellipse cx="650" cy="710" rx="150" ry="38" fill="#b98b5e" stroke="#8b623d" stroke-width="3"/>
+  <ellipse cx="650" cy="702" rx="140" ry="32" fill="#cda074"/>
+  <rect x="600" y="676" width="72" height="14" rx="3" fill="#f4ead9" transform="rotate(-5 636 683)"/>
+  <path d="M710 694v-46" stroke="#5f6f4e" stroke-width="4"/>
+  <path d="M710 650q-24-22-38-8 18 0 38 8Z" fill="#6f8a59"/><path d="M710 650q22-22 36-6-18 0-36 6Z" fill="#6f8a59"/>
+  <ellipse cx="710" cy="654" rx="14" ry="18" fill="#e6d4b8"/>
+
+  <!-- Planta grande derecha -->
+  <g>
+    <path d="M1480 720l-16 84h86l-16-84Z" fill="#b87a55"/>
+    <ellipse cx="1498" cy="720" rx="44" ry="12" fill="#9c6445"/>
+    <g stroke="#4f6b48" stroke-width="6" fill="none">
+      <path d="M1498 720q-6-120-30-220"/><path d="M1498 720q20-110 46-190"/><path d="M1498 720q-24-90-70-150"/>
+    </g>
+    <g fill="#5b7a50">
+      <ellipse cx="1450" cy="500" rx="36" ry="18" transform="rotate(-32 1450 500)"/>
+      <ellipse cx="1480" cy="540" rx="34" ry="17" transform="rotate(24 1480 540)"/>
+      <ellipse cx="1535" cy="530" rx="36" ry="18" transform="rotate(30 1535 530)"/>
+      <ellipse cx="1425" cy="580" rx="34" ry="18" transform="rotate(-20 1425 580)"/>
+      <ellipse cx="1488" cy="620" rx="38" ry="18" transform="rotate(18 1488 620)"/>
+      <ellipse cx="1550" cy="600" rx="32" ry="16" transform="rotate(-15 1550 600)"/>
+    </g>
+    <g fill="#74915f" opacity="0.85">
+      <ellipse cx="1468" cy="478" rx="26" ry="13" transform="rotate(-25 1468 478)"/>
+      <ellipse cx="1542" cy="555" rx="28" ry="14" transform="rotate(22 1542 555)"/>
+    </g>
+  </g>
+
+  <!-- Detalle de luz cálida -->
+  <rect width="1600" height="900" fill="#ffdfa8" opacity="0.06"/>
+</svg>
