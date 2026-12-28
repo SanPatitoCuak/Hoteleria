@@ -147,6 +147,30 @@
     return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
   }
 
+  async function sendWhatsAppMessage(name, phone, message) {
+    const cfg = window.AURORA_WHATSAPP;
+    if (!cfg || !cfg.enabled || !cfg.endpoint) return { sent: false, reason: 'not_configured' };
+    const controller = new AbortController();
+    const timer = setTimeout(() => controller.abort(), 12000);
+    try {
+      const res = await fetch(cfg.endpoint, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ name, phone, message, toNumber: cfg.toNumber || undefined }),
+        signal: controller.signal
+      });
+      if (!res.ok) throw new Error('HTTP ' + res.status);
+      const data = await res.json().catch(() => ({}));
+      if (data && data.ok === false) throw new Error(data.error || 'Error del servicio');
+      return { sent: true };
+    } catch (err) {
+      console.warn('[AuroraStays] No se pudo enviar por WhatsApp:', err);
+      return { sent: false, reason: (err && err.message) ? err.message : 'red' };
+    } finally {
+      clearTimeout(timer);
+    }
+  }
+
   function bindLanding() {
     const form = document.getElementById('landing-contact-form');
     const feedback = document.getElementById('contact-feedback');
@@ -199,7 +223,13 @@
           detail: 'Mensaje de ' + name + (phone ? ' (' + phone + ')' : '') + ': ' + message,
           meta: { kind: 'contact', name, phone, message }
         });
-        feedback.textContent = '¡Gracias, ' + name + '! Tu mensaje quedó registrado. Para atención inmediata abre el chat de reservas.';
+        const wa = await sendWhatsAppMessage(name, phone, message);
+        feedback.textContent = wa.sent
+          ? '¡Gracias, ' + name + '! Tu mensaje fue enviado por WhatsApp y quedó registrado localmente.'
+          : '¡Gracias, ' + name + '! Tu mensaje quedó registrado localmente' +
+            (wa.reason === 'not_configured'
+              ? '. Para atención inmediata abre el chat de reservas.'
+              : ', pero no se pudo enviar por WhatsApp (' + wa.reason + ').');
         feedback.classList.remove('hidden');
         form.reset();
       } catch (err) {

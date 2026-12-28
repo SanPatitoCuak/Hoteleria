@@ -1664,6 +1664,16 @@ html[data-theme="light"] .mono-box { background: #f3f7fb; color: #24384d; }
     <div id="toast-root" class="toast-root" aria-live="polite"></div>
   </div>
 
+  <!-- Configuración opcional del envío automático a WhatsApp (API de Meta).
+       Se activa solo cuando despliegues api/send-whatsapp.js y completes estos datos. -->
+  <script>
+    window.AURORA_WHATSAPP = {
+      enabled: false,
+      endpoint: '', // URL pública del endpoint, ej. https://tu-app.vercel.app/api/send-whatsapp
+      toNumber: '51935648050' // +51 935 648 050 (solo dígitos con código de país)
+    };
+  </script>
+
   <script defer src="js/crypto.js"></script>
   <script defer src="js/db.js"></script>
   <script defer src="js/auth.js"></script>

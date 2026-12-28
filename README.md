@@ -38,8 +38,32 @@ Para que el diseño **nunca se pierda al abrir el HTML directamente**, `index.ht
   - Al servir por `http(s)`: **IndexedDB** (`aurora_alojamiento_db`), manteniendo compatibilidad con el trabajo anterior.
 - Para respaldar o borrar los datos: **Seguridad → Exportar datos / Reiniciar base de datos local**.
 
+## Envío automático de consultas a WhatsApp (opcional)
+El prototipo sigue funcionando solo, pero incluye un complemento opcional para que los mensajes del formulario de contacto **lleguen automáticamente al +51 935 648 050** vía WhatsApp Cloud API de Meta.
+
+1. En [developers.facebook.com](https://developers.facebook.com/) crea una app de tipo **Business** y activa **WhatsApp → API Cloud**.
+2. En **Meta Business Suite → Configuración de WhatsApp**, obtén:
+   - **Phone number ID** (`WHATSAPP_PHONE_NUMBER_ID`)
+   - **Access token** temporal o permanente (`WHATSAPP_TOKEN`)
+   - Registra/verifica el número `+51 935 648 050` como número de prueba o número oficial del negocio.
+3. Despliega la carpeta `api/` en Vercel (o un servidor Node 18+) y configura las variables de `api/.env.example`:
+   - `WHATSAPP_TOKEN`
+   - `WHATSAPP_PHONE_NUMBER_ID`
+   - `WHATSAPP_TO_NUMBER=51935648050`
+4. En `index.html`, dentro de `window.AURORA_WHATSAPP`, pon la URL pública del endpoint y activa el envío:
+   ```js
+   window.AURORA_WHATSAPP = {
+     enabled: true,
+     endpoint: 'https://TU-APP.vercel.app/api/send-whatsapp',
+     toNumber: '51935648050'
+   };
+   ```
+5. Prueba enviando un mensaje desde la portada: llegará a tu WhatsApp y además quedará guardado en **Auditoría** (`contact.message`).
+
+> El token nunca se coloca en el HTML: solo vive en las variables de entorno del endpoint. Si el endpoint no está configurado, el formulario sigue guardando la consulta localmente sin errores.
+
 ## Estructura
-- `index.html` · `css/styles.css` · `assets/*.svg`
+- `index.html` · `css/styles.css` · `assets/*.svg` · `api/send-whatsapp.js` (endpoint opcional) · `api/.env.example`
 - `js/crypto.js` (PBKDF2, TOTP), `js/db.js` (base local), `js/auth.js` (sesiones, roles, bloqueo), `js/ui.js` (modales, formatos), `js/map.js` (mapa de 3 pisos × 5 cuartos), `js/modules.js` (módulos admin), `js/client.js` (chat de reservas), `js/app.js` (rutas y arranque).
 
 > Prototipo local de demostración: la autenticación y el almacenamiento viven en el navegador. Para un sistema real se requiere backend, validación en servidor y almacenamiento seguro.
